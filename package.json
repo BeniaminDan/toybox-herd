@@ -1,0 +1,14 @@
+{
+  "name": "herd",
+  "private": true,
+  "description": "Be the sheepdog and get the flock into the pen.",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node -e \"require('fs').cpSync('node_modules/toybox-kit/src', 'public/vendor/toybar', { recursive: true })\"",
+    "start": "npx serve public",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "toybox-kit": "github:BeniaminDan/toybox-kit#v0.1.1"
+  }
+}
